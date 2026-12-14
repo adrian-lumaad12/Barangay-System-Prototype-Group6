@@ -1,11 +1,14 @@
 # Project Proposal: Barangay San Isidro Document & Clearance Portal
 
 **Course / Subject:** *Web Development 3*  
-**Submitted by:** **Cabarroguis, Kevin**
-                  **Lumaad, Adrian**
-                  **Macadato, Jawawie**
-                  **Tan, Ramon Joseph**
-                  **Vanguardia, Gethsemane**  
+
+**Submitted by:** 
+- Cabarroguis, Kevin
+- Lumaad, Adrian
+- Macadato, Jawawie
+- Tan, Ramon Joseph
+- Vanguardia, Gethsemane
+                  
 **Section:** *BSINFOTECH-3A*  
 
 ---
