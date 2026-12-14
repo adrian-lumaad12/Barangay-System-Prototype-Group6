@@ -2,14 +2,17 @@
 
 # Barangay San Isidro — Document & Clearance Portal (UI Prototype)
 
-**Name(s):**  
+**Name(s):**
+
 - Cabarroguis, Kevin
 - Lumaad, Adrian
 - Macadato, Jawawie
 - Tan, Ramon Joseph
 - Vanguardia, Gethsemane
-**Section:** *BSINFOTECH-3A*  
-**Project Proposal:** See [PROPOSAL.md](./PROPOSAL.md)  
+
+**Section:** *BSINFOTECH-3A*
+
+**Project Proposal:** See [PROPOSAL.md](./PROPOSAL.md)
 
 > **Prototype Disclaimer:** All resident names, addresses, contact numbers, IDs, and request records in this prototype are **fictional sample data** created solely for UI demonstration. No database or backend is used; actions are simulated in-browser.
 
