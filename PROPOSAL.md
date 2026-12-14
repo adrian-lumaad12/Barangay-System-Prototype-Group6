@@ -1,9 +1,12 @@
 # Project Proposal: Barangay San Isidro Document & Clearance Portal
 
-**Course / Subject:** *[Insert Course Name]*  
-**Submitted by:** *[Your Name(s)]*  
-**Section:** *[Your Section]*  
-**Date:** December 9, 2026  
+**Course / Subject:** *Web Development 3*  
+**Submitted by:** **Cabarroguis, Kevin**
+                  **Lumaad, Adrian**
+                  **Macadato, Jawawie**
+                  **Tan, Ramon Joseph**
+                  **Vanguardia, Gethsemane**  
+**Section:** *BSINFOTECH-3A*  
 
 ---
 
